@@ -1,3 +1,15 @@
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+>
+> It was published in May 2024, when Unitree's official Python SDK had only just come out and
+> covered little beyond basic DDS and sport control. This fork added the Go2 service clients that
+> were missing at the time (motion switcher, audio hub, GPT, VUI, obstacle avoidance, video,
+> robot state).
+>
+> The official SDK has since caught up and gone much further (Go2, B2, G1, H1 and more) and is
+> actively maintained. **Please use it instead:**
+> **[unitreerobotics/unitree_sdk2_python](https://github.com/unitreerobotics/unitree_sdk2_python)**
+
 # unitree_sdk2_python
 Python interface for unitree sdk2
 
